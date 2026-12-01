@@ -1,0 +1,11 @@
+{
+  "name": "code-gate",
+  "version": "0.1.0",
+  "description": "Prove a change was reviewed before it landed: a deterministic gate, then a reviewer held to evidence.",
+  "author": {
+    "name": "dandrok"
+  },
+  "homepage": "https://github.com/dandrok/code-gate",
+  "repository": "https://github.com/dandrok/code-gate",
+  "license": "MIT"
+}
